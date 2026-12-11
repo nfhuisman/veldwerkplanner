@@ -60,7 +60,7 @@ th{color:var(--soft);font-weight:600}
 
 <h2 id="project"><span class="step">1</span>Project</h2>
 <ul>
-<li>Kies <strong>Nieuw project</strong> en vul een naam en locatie in.</li>
+<li>Kies <strong>Nieuw project</strong> en vul een naam en locatie in. Nieuw met de planner? Met <strong>Voorbeeldproject</strong> laad je een ingevuld voorbeeld (renovatie van een rijtjeswoning met vleermuizen, huismus en gierzwaluw) en zie je meteen een compleet plan. Verwijder het gerust als je het niet meer nodig hebt.</li>
 <li>Kies de <strong>provincie (bevoegd gezag)</strong>. Die bepaalt welke provinciale vrijstellingen, provinciale onderzoekseisen en welke lijst met jaarrond beschermde nesten in stap 2 worden getoond. Zonder provincie zie je de landelijke situatie. De provincie bepaalt ook de tijden van zonsopkomst en zonsondergang waarmee de planner rekent (zie hieronder). Wissel je van provincie, dan haalt de planner functies die alleen in de vorige provincie gelden uit de selectie en meldt welke dat zijn; ingevulde bezoekgegevens blijven bewaard.</li>
 <li>De <strong>startdatum</strong> is optioneel: de planner plant bezoeken pas vanaf die datum, bijvoorbeeld als het project pas in maart begint. Leeg betekent vanaf vandaag.</li>
 <li>De <strong>harde deadline</strong> is optioneel: de datum waarop het onderzoek klaar moet zijn, bijvoorbeeld voor een vergunningaanvraag. De planner waarschuwt als een functie daarvóór niet haalbaar is.</li>
@@ -75,6 +75,8 @@ th{color:var(--soft);font-weight:600}
 <li>De soortgroepen zijn: vleermuizen, grondgebonden zoogdieren, vogels, reptielen, amfibieën, vissen, weekdieren, vlinders, libellen, kevers, planten en mossen, en overige.</li>
 <li><strong>Zeldzame soorten</strong> staan per groep ingeklapt onderaan. Kies ze alleen bij aanwijzingen of als het project binnen het verspreidingsgebied ligt.</li>
 <li>Onder <strong>Jouw selectie</strong> zie je wat je hebt gekozen. Met het kruisje haal je een functie weg.</li>
+<li><strong>Alle functies selecteren</strong> kiest alle functies van een soort behalve de alternatieve methoden: tussen alternatieven kies je zelf.</li>
+<li>Een <strong>grijze functie</strong> kun je in de gekozen provincie niet kiezen. De reden staat erbij: de provincie accepteert de methode niet (bijvoorbeeld dakpannen lichten bij de huismus in Gelderland), of hanteert een eigen variant, die er dan direct boven staat.</li>
 </ul>
 <h3>Labels bij soorten en functies</h3>
 <table>
@@ -89,6 +91,7 @@ th{color:var(--soft);font-weight:600}
 </table>
 <p>Staat een soort niet in de lijst omdat er alleen eisen van een andere provincie voor in de bibliotheek staan, dan zie je dat onderaan stap 2 ("Niet getoond in …"). Kies die provincie in stap 1 of bekijk de soort in de Bibliotheek.</p>
 <h3>Meldingen bij het kiezen</h3>
+<p>Meldingen staan onder de soort, kort, met <strong>meer</strong> voor de volledige tekst. De kleur geeft het belang aan: <span style="color:#c0392b">●</span> rood maakt het onderzoek ongeldig als je er niets mee doet (bijvoorbeeld een methode die de provincie niet accepteert, of een verplichte combinatie die ontbreekt); <span style="color:#d98a1c">●</span> oranje is een keuze die nog open staat of een aanbeveling; grijze achtergrondpunten staan ingeklapt. Regels die voor het hele project gelden, zoals de 75%-vuistregel bij vleermuizen, staan één keer bovenaan stap 2 onder <strong>Geldt voor het hele project</strong>.</p>
 <table>
 <tr><th>Melding</th><th>Betekenis</th></tr>
 <tr><td>… zijn alternatieven voor elkaar</td><td>Deze functies onderzoeken hetzelfde met een andere methode of volgens een andere bron (bijvoorbeeld NGB tegenover BIJ12). Kies wat voor het project nodig is; meestal is dat één van de opties. Sommige methoden mogen wel samen, zoals eDNA en elektrovisserij bij de grote modderkruiper.</td></tr>
@@ -106,7 +109,7 @@ th{color:var(--soft);font-weight:600}
 <p>Met het vinkje <strong>Algemene broedvogels: broedseizoen tonen</strong> verschijnt het broedseizoen (15 maart t/m 15 juli) als aandachtsperiode in de tijdlijn, het veldbezoekplan en de export. Dit is geen onderzoeksprotocol en levert geen veldbezoeken op. Enkele soorten broeden eerder of later; de Vogelrichtlijn en de algemene zorgplicht gelden altijd.</p>
 
 <h2 id="tijdlijn"><span class="step">3</span>Tijdlijn en voortgang</h2>
-<p>Per functie zie je een balk met de streep van vandaag en, als je die hebt ingevuld, de startdatum en de deadline. Loopt het onderzoek langer door, dan loopt de tijdlijn mee tot en met 2028. Boven de balken staat een legenda met de kleuren: ideale periode, suboptimale periode, risico en periode voorbij.</p>
+<p>Per functie zie je een balk met de streep van vandaag en, als je die hebt ingevuld, de startdatum en de deadline. Loopt het onderzoek langer door, dan loopt de tijdlijn mee tot en met 2028. Boven de balken staat een legenda met de kleuren: ideale periode, suboptimale periode, risico en periode voorbij. Per functie zie je het venster, het aantal bezoeken en het tijdstip; vaste momenten, de manier waarop de planner het tijdstip leest, de opbouw en het weer staan onder <strong>Details</strong>.</p>
 <table>
 <tr><th>Begrip</th><th>Betekenis</th></tr>
 <tr><td>Ideale periode</td><td>De periode die het protocol als optimaal noemt (donkere balk).</td></tr>
@@ -139,12 +142,12 @@ th{color:var(--soft);font-weight:600}
 <h2 id="plan"><span class="step">4</span>Veldbezoekplan en export</h2>
 <p>Het veldbezoekplan deelt alle nog openstaande bezoeken in zo min mogelijk veldbezoeken in. Het is een voorstel: jij bepaalt de uiteindelijke data.</p>
 <ul>
-<li>Per veldbezoek zie je de <strong>vroegste en de uiterste datum</strong>, welke functies je dan combineert, het tijdstip, het aantal personen en het weer.</li>
+<li>Per veldbezoek zie je de <strong>vroegste en de uiterste datum</strong>, welke functies je dan combineert, het tijdstip en het aantal personen. Het weer, de aandachtspunten, de toelichting en het markeren van het bezoek staan onder <strong>Weer, aandachtspunten en bezoek markeren</strong>. Waarschuwingen (bijvoorbeeld een venster dat krap wordt) blijven altijd zichtbaar.</li>
 <li>Bij <strong>Tussenperiode</strong> staat hoeveel dagen er minimaal na een eerder veldbezoek moeten zitten. Noemt de bron geen tussenperiode, dan spreidt de planner de bezoeken indicatief over de periode; dat staat er dan bij.</li>
 <li>De planner houdt rekening met vaste bezoekmomenten, het tijdstip op de dag, de volgorde van functies (bijvoorbeeld eerst het verkennend vleermuisonderzoek), uitgevoerde en geplande bezoeken, de startdatum en de deadline.</li>
 <li>Bij het <strong>tijdstip</strong> staat het venster ten opzichte van zonsopkomst of zonsondergang. Ligt een tijdpunt ver daarvan af, dan toont de planner de kloktijd (bijvoorbeeld "ca. 15:00"). Bij functies met tijdstip-opties staan beide opties.</li>
-<li>Het <strong>bezoeknummer</strong> (bijvoorbeeld "bezoek 2/3") is hetzelfde als in stap 3 bij Bezoeken en voortgang.</li>
-<li>Bovenaan het plan staan de <strong>aandachtspunten</strong>: alle meldingen uit stap 2, zoals indicatieve functies, provinciale eisen en de 75%-vuistregel.</li>
+<li>Het <strong>bezoeknummer</strong> (bijvoorbeeld "bezoek 2/3") volgt de datum: bezoek 1 is het eerste bezoek in de tijd, ook als dat een vast moment is. Stap 3 gebruikt dezelfde nummers en volgorde bij Bezoeken en voortgang.</li>
+<li>Bovenaan het plan staan de <strong>aandachtspunten</strong>: de meldingen uit stap 2, met dezelfde kleuren. Een melding die voor meerdere soorten geldt, staat er één keer, met alle soorten erbij.</li>
 <li>Met <strong>Markeer dit bezoek als</strong> zet je alle functies van een veldbezoek in één keer op gepland of uitgevoerd.</li>
 </ul>
 <h3>Instellingen</h3>
