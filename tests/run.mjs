@@ -84,7 +84,7 @@ async function runPlan(browser, sc) {
         rounds: captured.flat(),
         domRows: out.querySelectorAll('.timeline-row').length,
         problems: [...out.querySelectorAll(':scope > .risk-note')].map(e => e.textContent.trim()),
-        notes: [...out.querySelectorAll(':scope > .detail')].map(e => e.textContent.trim()),
+        notes: [...out.querySelectorAll(':scope > .detail, .plan-notes .w')].map(e => e.textContent.trim()),
         text: out.innerText
       };
     }, sc);
